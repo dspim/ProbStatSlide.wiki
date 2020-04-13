@@ -1,0 +1,2 @@
+- [01-Discrete](https://dspim.github.io/ProbStatSlide/02-Distribution/01-Discrete.html)
+- [02-Continuous](https://dspim.github.io/ProbStatSlide/02-Distribution/02-Continuous.html)

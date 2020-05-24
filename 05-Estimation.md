@@ -1,1 +1,1 @@
-- [01-Estimation](./05-Estimation/01-Estimation.html)
+- [01-Estimation](https://dspim.github.io/ProbStatSlide/05-Estimation/01-Estimation.html)

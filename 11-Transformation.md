@@ -1,1 +1,1 @@
-- [01-Transformation](./11-Transformation/01-Transformation.html)
+- [01-Transformation](https://dspim.github.io/ProbStatSlide/11-Transformation/01-Transformation.html)

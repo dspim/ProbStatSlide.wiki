@@ -1,1 +1,1 @@
-- [01-Hypothesis-Testing](./06-Hypothesis-Testing/01-Hypothesis-Testing.html)
+- [01-Hypothesis-Testing](https://dspim.github.io/ProbStatSlide/06-Hypothesis-Testing/01-Hypothesis-Testing.html)

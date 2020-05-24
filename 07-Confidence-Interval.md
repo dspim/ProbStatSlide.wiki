@@ -1,1 +1,1 @@
-- [01-Confidence-Interval](./07-Condidence-Interval/01-Confidence-Interval.html)
+- [01-Confidence-Interval](https://dspim.github.io/ProbStatSlide/07-Condidence-Interval/01-Confidence-Interval.html)

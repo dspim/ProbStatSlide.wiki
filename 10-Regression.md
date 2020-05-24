@@ -1,1 +1,1 @@
-- [01-Regression](./10-Regression/01-Regression.html)
+- [01-Regression](https://dspim.github.io/ProbStatSlide/10-Regression/01-Regression.html)

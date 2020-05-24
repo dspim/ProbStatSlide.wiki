@@ -1,1 +1,1 @@
-- [01-Anova](./09-Analysis-Of-Variance/01-Anova.html)
+- [01-Anova](https://dspim.github.io/ProbStatSlide/09-Analysis-Of-Variance/01-Anova.html)

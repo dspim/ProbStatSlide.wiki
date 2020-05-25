@@ -1,0 +1,1 @@
+- [01-Smoothing](https://dspim.github.io/ProbStatSlide/12-Smoothing/01-Smoothing.html)
